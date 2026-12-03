@@ -2,7 +2,7 @@
 
 const { setTimeout } = require('timers/promises')
 const pWaitFor = require('p-wait-for')
-const pidtree = require('pidtree')
+const pidtree = require('pidtree').default
 const pEvery = require('p-every')
 const psList = require('ps-list')
 const $ = require('tinyspawn')
